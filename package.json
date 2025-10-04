@@ -1,0 +1,29 @@
+{
+  "name": "vibe-portfolio",
+  "version": "1.0.0",
+  "description": "World-class Software Engineer Portfolio",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "dashboard"
+  ],
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:dashboard": "cd dashboard && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "build:all": "npm run build:backend && npm run build:frontend",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../dashboard && npm install"
+  },
+  "keywords": [
+    "portfolio",
+    "nextjs",
+    "hono",
+    "supabase",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
